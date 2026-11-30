@@ -182,19 +182,17 @@ a:hover {
 .master-hero {
   /* idk man update later */
 }
-.hero-text h1 {
+.hero-text {
   font-family: var(--font-serif);
 
   /* gap: 1.5rem; only works on "flex/grid containers" and doesnt add space between text btw */
-  padding-block: 1.5rem;
   font-size: 2.5rem;
 }
-.hero-text p {
-  font-family: var(--font-serif);
-
-  gap: 1.5rem; /* ?? */
+h1.hero-text {
+  padding-block: 1.5rem;
+}
+p.hero-text {
   padding-block: 1rem;
-  font-size: 2.5rem;
 }
 .hero-a {
   font-weight: normal;
