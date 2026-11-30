@@ -189,10 +189,11 @@ a:hover {
   font-size: 2.5rem;
 }
 h1.hero-text {
-  padding-block: 1.5rem;
+  padding-block: 0rem;
 }
 p.hero-text {
-  padding-block: 1rem;
+  padding-block: 0rem;
+  margin-top: -0.5rem;
 }
 .hero-a {
   font-weight: normal;
@@ -269,4 +270,14 @@ p.hero-text {
 .navbar-logo {
   font-family: var(--font-wide);
   color: var(--accent1); /* why no apply?? */
+}
+
+/* flesbox ig */
+.homepage-columns {
+  display: flex;
+  gap: clamp(1.5rem, 5vw, 3rem); /* gap is 5% of viewport and stays between 1.5rem and 3rem */
+
+  /* dont let high-res images render at nativ resolution; keep them locked in the div */
+  max-width: 100%;
+  height: auto;
 }
