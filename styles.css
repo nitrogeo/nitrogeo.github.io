@@ -57,6 +57,12 @@
 }
 
 @font-face {
+    font-family: 'Geist Serif';
+    font-weight: 400;
+    src: url('assets/fonts/geist-serif/GeistSerifVF.woff2') format('woff2');
+}
+
+@font-face {
     font-family: 'Geist Mono';
     font-weight: 400;
     src: url('assets/fonts/geist-mono/GeistMono-Regular.woff2') format('woff2');
@@ -95,6 +101,7 @@
   --font-chill: "Knewave"; /* make it the ones from figma later lol // done idk when lol; 10.20.2026*/
   --font-pixel: "Geist Pixel";
   --font-wide: "Zalando Sans SemiExpanded";
+  --font-gserif: "Geist Serif";
 }
 
 
@@ -120,7 +127,7 @@ a {
 
 /* Mouse-over (hover) state */
 a:hover {
-  color: var(--accent1);
+  color: var(--text);
 }
 
 /* Shared page boundaries // margin? pretty sure */
@@ -177,11 +184,29 @@ a:hover {
 .hero-a {
   font-weight: normal;
   color: var(--accent1);
-  font-family: var(--font-wide);
+  font-family: var(--font-serif);
 }
-.hero-b {
-  color: var(--accent2)
+.hero-c {
+  color: var(--accent2);
 }
+
+.hero-c1 {
+  color: var(--accent2);
+  font-family: var(--font-mono);
+  font-size: 2.4rem;
+  letter-spacing: -0.1em;
+}
+.hero-c2 {
+  color: var(--accent2);
+  font-family: var(--font-pixel);
+  
+}
+.hero-c3 {
+  color: var(--accent2);
+  font-family: var(--font-gserif);
+  letter-spacing: 0.03em;
+}
+
 
 .btn { /* learn ts fr */
   /* learn vro */
