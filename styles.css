@@ -291,7 +291,6 @@ p.hero-text {
 
 /* THESE MUST be in different items so the divs have a auto-layout size but the image has more bounds over its auto-scaling than the text does*/
 .homepage-column-child {
-  flex: 1 1 330px;
   max-width: 90%; /* literally makes the text have a thinner margin than the flexbox-auto-layout-box itself! */
 }
 .homepage-column-child img {
@@ -299,4 +298,18 @@ p.hero-text {
   /* scale to fit fr */
   height: auto;
   width: auto;
+}
+.child-text {
+  flex: 1.2 1 250px;
+  max-width: 90%; /* literally makes the text have a thinner margin than the flexbox-auto-layout-box itself! */
+}
+.child-img {
+  flex: 1 1 250px;
+  max-width: 90%; /* literally makes the text have a thinner margin than the flexbox-auto-layout-box itself! */
+}
+.child-laptop {
+    position: relative; /* gives laptop interior a coord. box/plane */
+}
+.child-bkg {
+  position: absolute;
 }
