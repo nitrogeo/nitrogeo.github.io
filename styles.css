@@ -132,7 +132,7 @@ a:hover {
 
 /* Shared page boundaries // margin? pretty sure */
 .site-shell { /* doesnt work btw ?? idk fixing */
-    width: min(90%, 48rem);
+    width: min(90%, 60rem); /* 48 vs 55 vs others? idk */
     margin-inline: auto;
 }
 
@@ -187,6 +187,7 @@ a:hover {
 
   /* gap: 1.5rem; only works on "flex/grid containers" and doesnt add space between text btw */
   font-size: 2.5rem;
+  font-size: clamp(1.75rem, 5vw, 2.5rem); /* YAY makes text scale with ui */
 }
 h1.hero-text {
   padding-block: 0rem;
@@ -202,12 +203,13 @@ p.hero-text {
 }
 .hero-c {
   color: var(--accent2);
+  /* font-size: 2.4rem; */
 }
 
 .hero-c1 {
   color: var(--accent2);
   font-family: var(--font-mono);
-  font-size: 2.4rem;
+
   letter-spacing: -0.1em;
 }
 .hero-c2 {
@@ -235,6 +237,8 @@ p.hero-text {
   /* learn vro */
   transition: background-color 0.2s ease, color 0.2s ease;
   font-family: var(--font-wide);
+
+  font-size: 0.95rem; /* YAY makes text scale with ui */
 }
 .button-a {
   color: var(--accent1);
@@ -275,9 +279,24 @@ p.hero-text {
 /* flesbox ig */
 .homepage-columns {
   display: flex;
-  gap: clamp(1.5rem, 5vw, 3rem); /* gap is 5% of viewport and stays between 1.5rem and 3rem */
+  gap: clamp(1.5rem, 1vw, 3rem); /* gap is 5% of viewport and stays between 1.5rem and 3rem */
 
   /* dont let high-res images render at nativ resolution; keep them locked in the div */
+
+  justify-content: space-between;
+
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+/* THESE MUST be in different items so the divs have a auto-layout size but the image has more bounds over its auto-scaling than the text does*/
+.homepage-column-child {
+  flex: 1 1 425px;
+  max-width: 90%; /* literally makes the text have a thinner margin than the flexbox-auto-layout-box itself! */
+}
+.homepage-column-child img {
   max-width: 100%;
+  /* scale to fit fr */
   height: auto;
+  width: auto;
 }
