@@ -141,11 +141,12 @@ a:hover {
 /* navbar stuff! */
 /* Navbar */
 .navbar {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 1.5rem;
-    padding-block: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  padding-block: 1.5rem;
+  position: sticky;
 }
 
 .navbar-links {
@@ -310,6 +311,18 @@ p.hero-text {
 .child-laptop {
     position: relative; /* gives laptop interior a coord. box/plane */
 }
+.child-laptop img {
+    position: relative; /* gives laptop interior a coord. box/plane */
+    z-index: 2;
+}
 .child-bkg {
   position: absolute;
+  top: 11%; 
+  left: 11%; 
+  width: 78%; 
+  height: 85%;
+}
+.child-bkg img {
+  width: 100%; height: 100%; object-fit: cover;
+  z-index: 1;
 }
