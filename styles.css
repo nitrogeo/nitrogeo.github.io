@@ -316,7 +316,7 @@ p.hero-text {
     z-index: 2;
 }
 .child-bkg {
-  position: absolute;
+  position: absolute; /* relateive is its "boundary" */
   top: 11%; 
   left: 11%; 
   width: 78%; 
