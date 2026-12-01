@@ -44,6 +44,13 @@
 }
 
 @font-face {
+  font-family: 'Inter';
+  font-weight: 700;
+  font-style: bold;
+  src: url('assets/fonts/inter/Inter-Bold.woff2') format('woff2');
+}
+
+@font-face {
   font-family: 'Instrument Serif';
   font-weight: 400;
   src: url('assets/fonts/instrument-serif/InstrumentSerif-Regular.woff2') format('woff2');
@@ -179,7 +186,7 @@ a:hover {
 
 
 
-/* custom HERO classes */
+/* custom HERO + text classes */
 .master-hero {
   /* idk man update later */
 }
@@ -192,6 +199,10 @@ a:hover {
 }
 h1.hero-text {
   padding-block: 0rem;
+}
+h2.h2-text {
+  font-size: 1.1rem;
+  font-weight: bold;
 }
 p.hero-text {
   padding-block: 0rem;
@@ -223,6 +234,12 @@ p.hero-text {
   font-family: var(--font-gserif);
   letter-spacing: 0.03em;
 }
+
+.italic-sans-serif {
+  font-family: var(--font-main);
+  font-style: italic;
+}
+
 
 
 .btn { /* learn ts fr */
