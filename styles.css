@@ -239,6 +239,10 @@ p.hero-text {
   font-family: var(--font-main);
   font-style: italic;
 }
+.dia-links {
+  font-family: var(--font-wide);
+  font-weight: 500;
+}
 
 
 
