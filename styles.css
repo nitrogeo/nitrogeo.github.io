@@ -16,13 +16,13 @@
 
 
 @font-face {
-  font-family: 'Zalando Sans SemiExpanded';
+  font-family: 'Zalando Sans Expanded';
   font-weight: 400;
   src: url('assets/fonts/zalando-expanded/ZalandoSansExpanded-VariableFont_wght.woff2') format('woff2');
 }
 
 @font-face {
-  font-family: 'Zalando Sans SemiExpanded';
+  font-family: 'Zalando Sans Expanded';
   font-weight: 400;
   font-style: italic;
   src: url('assets/fonts/zalando-expanded/ZalandoSansExpanded-Italic-VariableFont_wght.woff2') format('woff2');
@@ -108,6 +108,7 @@
   --font-chill: "Knewave"; /* make it the ones from figma later lol // done idk when lol; 10.20.2026*/
   --font-pixel: "Geist Pixel";
   --font-wide: "Zalando Sans SemiExpanded";
+  --font-wider: "Zalando Sans Expanded";
   --font-gserif: "Geist Serif";
 }
 
