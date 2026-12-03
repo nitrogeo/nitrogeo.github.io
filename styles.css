@@ -299,6 +299,9 @@ p.hero-text {
   color: var(--accent1); /* why no apply?? */
 }
 
+
+
+
 /* flesbox ig */
 .homepage-columns {
   display: flex;
@@ -322,6 +325,10 @@ p.hero-text {
   height: auto;
   width: auto;
 }
+
+
+/* z indexes: 1 = wallpaper, 2 = dock, 3 = beszel */
+
 .child-text {
   flex: 1.2 1 250px;
   max-width: 90%; /* literally makes the text have a thinner margin than the flexbox-auto-layout-box itself! */
@@ -335,7 +342,7 @@ p.hero-text {
 }
 .child-laptop img {
     position: relative; /* gives laptop interior a coord. box/plane */
-    z-index: 2;
+    z-index: 3;
 }
 .child-bkg {
   position: absolute; /* relateive is its "boundary" */
@@ -347,4 +354,15 @@ p.hero-text {
 .child-bkg img {
   width: 100%; height: 100%; object-fit: cover;
   z-index: 1;
+}
+
+
+.laptop-dock {
+  z-index: 2;
+
+  position: absolute; /* relateive is its "boundary" */
+  top: 80%; 
+  left: 11%; 
+  width: 40%; 
+  height: 15%;
 }
