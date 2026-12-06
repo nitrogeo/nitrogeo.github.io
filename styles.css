@@ -95,10 +95,15 @@
   --bg: #24273a;
   /* --text: #f6f6f6; */
   --text: #cad3f5;
+  --text2: #8bafd0;
+  --grey: #2a2926;
   /* ========== */
   --accent1: #4980FF;
   --accent2: #F3ACE0;
   --accent3: #c6a0f6;
+  /* xxx more idk lol */
+  --accent4: #6fd596;
+  --accent5: #f9e2af;
 
   
   /* fonts */
@@ -198,9 +203,9 @@ a:hover {
   font-size: 2.5rem;
   font-size: clamp(1.5rem, 5vw, 1.9rem); /* YAY makes text scale with ui */
 }
-h1.hero-text {
+/* h1.hero-text {
   padding-block: 0rem;
-}
+} */
 h2.h2-text {
   font-size: 1.1rem;
   font-weight: bold;
@@ -214,35 +219,49 @@ p.hero-text {
   color: var(--accent1);
   font-family: var(--font-serif);
 }
-.hero-c {
+/* .hero-c {
   color: var(--accent2);
   /* font-size: 2.4rem; */
-}
-
-.hero-c1 {
+/* } */
+.hero-t {
   color: var(--accent2);
+  transition: text-decoration 0.5s ease;
+}
+.hero-t1 {
   font-family: var(--font-mono);
-
   letter-spacing: -0.1em;
 }
-.hero-c2 {
-  color: var(--accent2);
-  font-family: var(--font-pixel);
-  
+.hero-t1:hover {
+  text-decoration: underline double;
 }
-.hero-c3 {
-  color: var(--accent2);
+.hero-t2 {
+  font-family: var(--font-pixel);
+}
+.hero-t2:hover {
+  text-decoration: underline wavy;
+}
+.hero-t3 {
   font-family: var(--font-gserif);
   letter-spacing: 0.03em;
+}
+.hero-t3:hover {
+  text-decoration: underline dashed;
 }
 
 .italic-sans-serif {
   font-family: var(--font-main);
   font-style: italic;
 }
-.dia-links {
-  font-family: var(--font-wide);
-  font-weight: 500;
+
+/* more idk */
+.h1 {
+  font-family: var(--font-serif);
+  font-size: clamp(0.5rem, 5vw, 1rem); /* YAY makes text scale with ui */
+  color: var(--accent1)
+}
+.h2 {
+  font-family: var(--font-main);
+  font-size: clamp(0.5rem, 5vw, 1rem);
 }
 
 
@@ -344,6 +363,12 @@ p.hero-text {
     position: relative; /* gives laptop interior a coord. box/plane */
     z-index: 3;
 }
+.child-laptop button {
+  background: transparent; 
+  border: none; 
+  padding: 0; 
+  cursor: pointer; /* hand cursor */
+}
 .child-bkg {
   position: absolute; /* relateive is its "boundary" */
   top: 11%; 
@@ -362,7 +387,34 @@ p.hero-text {
 
   position: absolute; /* relateive is its "boundary" */
   top: 80%; 
-  left: 11%; 
+  left: 30%; 
   width: 40%; 
   height: 15%;
+
+  display: flex;
+  border: 2px solid #24273a90;
+  border-radius: 15px;
+  
+}
+.laptop-dock img {
+  width: 100%;
+  position: relative;
+}
+
+
+.dia-links-section {
+  font-family: var(--font-wide);
+  font-weight: 500;
+
+  /* underline: seruf ; */
+
+  /* display: flex; */
+}
+.dia-links a { /* make it "a" (links only) so more spcific than the master link styling ie itll apply the color */
+  /* color: var(--accent2); */
+  color: white;
+  text-decoration: underline dotted;
+  text-decoration-thickness: 1px; /* cant do 0.5px? */
+  /* text-decoration-inset: auto; */
+  text-decoration-color: var(--text2);
 }

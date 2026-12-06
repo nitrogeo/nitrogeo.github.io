@@ -40,3 +40,23 @@ old code + planning:
     -->
 ```
 
+# 12.05.2026 
+bro idk what else to do 11:43p so ill just yap here ig vro
+
+ok site plan
+
+homepage
+- hero blurb
+ - the nouns are interactive with the laptop
+- laptop
+ - dock of tools i use x interactive with hero blurb
+- dia-style links at bottom
+ - the actual links are brighter than surrounding text
+
+ about page
+ - little buisness/drivers liscnece ahh card? idk - or futurisitc loki / sci fi thing? idk lol
+
+uhh ok dock 11:51pm
+"developer"
+    - zen browser window with cloud ai + my own docs + mdn docs in split? ig
+    - zed editor window
