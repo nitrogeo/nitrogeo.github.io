@@ -396,13 +396,13 @@ h2 {
 
   /* removed hardcoded width to make it "hug" like figma lol */
   /* width: 40%;  */
-  height: 15%;
+  height: 25px;
   width: fit-content;
-  padding: 0px 4px; /* icon padding ("internal margin" basically) */
+  padding: 0px 2px; /* icon padding ("internal margin" basically) */
 
   display: flex;
   border: 2px solid #24273a90;
-  border-radius: 11px;
+  border-radius: 10px;
 
   /* clip */
   background-clip: border-box;
@@ -422,6 +422,24 @@ h2 {
 
   position: relative;
 }
+/* .laptop-dock img:hover {
+  animation: wiggle 0.4s ease-in-out infinite;
+}
+/* Define the wiggle movement */
+/*
+@keyframes wiggle {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(-5deg);
+  }
+  75% {
+    transform: rotate(5deg);
+  }
+} 
+*/
+ 
 
 
 .dia-links-section {
@@ -443,4 +461,16 @@ h2 {
   text-decoration-thickness: 1px; /* cant do 0.5px? yea just gets "rounded" to 1px */
   /* text-decoration-inset: auto; */
   text-decoration-color: var(--text2);
+}
+.dia-links a:hover {
+  color: var(--accent2);
+  text-decoration: underline dotted;
+  text-decoration-color: var(--accent1);
+}
+.dia-links img {
+  width: 15px;
+  height: 15px;
+  aspect-ratio: 1/1;
+  margin-right: 0.3rem;
+  margin-left: 0.1rem;
 }
