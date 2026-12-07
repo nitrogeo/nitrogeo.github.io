@@ -452,7 +452,7 @@ h2 {
 
   text-align: left;
   /* padding-left: 10%; */
-  padding-right: 10%;
+  padding-right: 13%; /* yea just moved to the columns lol */
 }
 .dia-links a { /* make it "a" (links only) so more spcific than the master link styling ie itll apply the color */
   /* color: var(--accent2); */
