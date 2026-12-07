@@ -41,7 +41,7 @@ old code + planning:
 ```
 
 # 12.05.2026 
-bro idk what else to do 11:43p so ill just yap here ig vro
+11:43p so ill just yap here ig vro
 
 ok site plan
 

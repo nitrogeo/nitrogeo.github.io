@@ -28,15 +28,14 @@ on github pages and vercel.
 i uses ai on:
 - some minor tab completion 
 - the script.js for pushing the navbar to other html pages from the navbar.html file
-- used it like a tutor a lil on some css box model stuff and help getting font styling to look like designs i made (without ai btw)
+- used it like a tutor a lil on some css + box model stuff and high-level help getting font styling to look like designs i made (without ai btw)
+
+also googled some css stuff as reference like MDN web docs and the ai overview's css info/properties
 
 # meta
 hiii!
 updates
-- 8.6.2026 11:43p
 
-v1
-dawn gradient lol
+v1: dawn gradient lol
 
-v2
-dawn gradient? nah catppucin + modern x zzz graphics/typography lol
+v2: catppucin + modern x zzz x refined-retro graphics/typography lol
