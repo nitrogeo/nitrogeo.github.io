@@ -100,7 +100,9 @@
   /* ========== */
   --accent1: #4980FF;
   --accent2: #F3ACE0;
-  --accent3: #c6a0f6;
+  /* changed 12.06.2026 btw; update in figma later */
+  --accent3 : #cd95f5;
+  --accent3b: #c6a0f6;
   /* xxx more idk lol */
   --accent4: #6fd596;
   --accent5: #f9e2af;
@@ -253,13 +255,13 @@ p.hero-text {
   font-style: italic;
 }
 
-/* more idk */
-.h1 {
+/* more idk // heading tags should be on their own bc they not real class names */
+h1 {
   font-family: var(--font-serif);
   font-size: clamp(0.5rem, 5vw, 1rem); /* YAY makes text scale with ui */
   color: var(--accent1)
 }
-.h2 {
+h2 {
   font-family: var(--font-main);
   font-size: clamp(0.5rem, 5vw, 1rem);
 }
@@ -386,18 +388,38 @@ p.hero-text {
   z-index: 2;
 
   position: absolute; /* relateive is its "boundary" */
-  top: 80%; 
-  left: 30%; 
-  width: 40%; 
+  bottom: 15%; /* bottom instead of top to actually be above the beszel - bottom makes more sense*/
+  
+  /* actually makes it centered! */
+  left: 50%; /* left edge at 50% */
+  transform: translateX(-50%); /* shift it left by 50% of its own width */
+
+  /* removed hardcoded width to make it "hug" like figma lol */
+  /* width: 40%;  */
   height: 15%;
+  width: fit-content;
+  padding: 0px 4px; /* icon padding ("internal margin" basically) */
 
   display: flex;
   border: 2px solid #24273a90;
-  border-radius: 15px;
+  border-radius: 11px;
+
+  /* clip */
+  background-clip: border-box;
+  /* overflow: hidden; */
+
+  /* blur! */
+  background-color: #24273a85; /* semi-transparent background */
+  backdrop-filter:  blur(2px); /* blur effect */
+  -webkit-backdrop-filter: blur(10px);
   
 }
 .laptop-dock img {
-  width: 100%;
+  /* makes then square and sotps FOUC that happens when its caluclating for all the icons */
+  width: 20px;
+  height: 20px;
+  aspect-ratio: 1/1;
+
   position: relative;
 }
 
@@ -409,12 +431,16 @@ p.hero-text {
   /* underline: seruf ; */
 
   /* display: flex; */
+
+  text-align: left;
+  /* padding-left: 10%; */
+  padding-right: 10%;
 }
 .dia-links a { /* make it "a" (links only) so more spcific than the master link styling ie itll apply the color */
   /* color: var(--accent2); */
   color: white;
   text-decoration: underline dotted;
-  text-decoration-thickness: 1px; /* cant do 0.5px? */
+  text-decoration-thickness: 1px; /* cant do 0.5px? yea just gets "rounded" to 1px */
   /* text-decoration-inset: auto; */
   text-decoration-color: var(--text2);
 }
