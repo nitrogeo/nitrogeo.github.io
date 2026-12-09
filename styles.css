@@ -363,7 +363,7 @@ h2 {
 }
 .child-laptop img {
     position: relative; /* gives laptop interior a coord. box/plane */
-    z-index: 3;
+    z-index: 2;
 }
 .child-laptop button {
   background: transparent; 
@@ -385,7 +385,7 @@ h2 {
 
 
 .laptop-dock {
-  z-index: 2;
+  z-index: 3; /* ABOVE EVERYTHING */
 
   position: absolute; /* relateive is its "boundary" */
   bottom: 15%; /* bottom instead of top to actually be above the beszel - bottom makes more sense*/
@@ -396,7 +396,7 @@ h2 {
 
   /* removed hardcoded width to make it "hug" like figma lol */
   /* width: 40%;  */
-  height: 25px;
+  /* height: 25px; */ /* hugs icons naturally when removed?? nah didnt work */
   width: fit-content;
   padding: 0px 2px; /* icon padding ("internal margin" basically) */
 
@@ -412,33 +412,35 @@ h2 {
   background-color: #24273a85; /* semi-transparent background */
   backdrop-filter:  blur(2px); /* blur effect */
   -webkit-backdrop-filter: blur(10px);
-  
+ 
 }
-.laptop-dock img {
+.laptop-dock img { /* also includes buttons bc all the imgs are buttons? // nah button speciically can change hitbox while not warping the image*/
   /* makes then square and sotps FOUC that happens when its caluclating for all the icons */
   width: 20px;
   height: 20px;
   aspect-ratio: 1/1;
 
   position: relative;
+
+  transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1); /* how to move when moused-over */
+
+  will-change: transform; /* stops flash of low-res when enlarging for hover anim ?? */
 }
-/* .laptop-dock img:hover {
-  animation: wiggle 0.4s ease-in-out infinite;
+.laptop-dock button {
+  padding: 0px 3px; */ /* vert then hor */  
 }
-/* Define the wiggle movement */
-/*
-@keyframes wiggle {
-  0%, 100% {
-    transform: rotate(0deg);
-  }
-  25% {
-    transform: rotate(-5deg);
-  }
-  75% {
-    transform: rotate(5deg);
-  }
-} 
-*/
+.laptop-dock button:hover img { /* should keep hitbox the same when moused-over vs "img:hover" - just best practice*/
+  /* animation: wiggle 0.4s ease-in-out infinite; */
+  
+  /* macos mouseover lol - what to actually do when moused over*/
+  transform: translateY(-4px) scale(1.2);
+}
+
+/* macos wave style hover movement */
+.laptop-dock button:hover + button img, /* adding "+ button" makes it work for not just the left icon but both???? thats correct but idk how */
+.laptop-dock button:has(+ button:hover) img {
+  transform: translateY(-2px) scale(1.1);
+}
  
 
 
