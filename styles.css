@@ -427,7 +427,7 @@ h2 {
   will-change: transform; /* stops flash of low-res when enlarging for hover anim ?? */
 }
 .laptop-dock button {
-  padding: 0px 3px; */ /* vert then hor */  
+  padding: 0px 3px; /* vert then hor */  
 }
 .laptop-dock button:hover img { /* should keep hitbox the same when moused-over vs "img:hover" - just best practice*/
   /* animation: wiggle 0.4s ease-in-out infinite; */
