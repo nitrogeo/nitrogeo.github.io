@@ -437,7 +437,7 @@ h2 {
 }
 
 /* macos wave style hover movement */
-.laptop-dock button:hover + button img, /* adding "+ button" makes it work for not just the left icon but both???? thats correct but idk how */
+.laptop-dock button:hover + button img, /* adding "+ button" makes it work for not just the left icon but both???? thats correct but idk */
 .laptop-dock button:has(+ button:hover) img {
   transform: translateY(-2px) scale(1.1);
 }
