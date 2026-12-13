@@ -1,5 +1,6 @@
 # Keep in git for design/AI reference; do not ship to Vercel deploys.
 # Official mechanism: https://vercel.com/docs/deployments/vercel-ignore
+# 12.12.2026 06:58pm checked idk
 
 # Design / insp dumps
 assets/@*/
