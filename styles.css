@@ -256,10 +256,13 @@ p.hero-text {
 }
 
 /* more idk // heading tags should be on their own bc they not real class names */
-h1 {
+h1.hero-text {
   font-family: var(--font-serif);
-  font-size: clamp(0.5rem, 5vw, 1rem); /* YAY makes text scale with ui */
-  color: var(--accent1)
+  /* font-size: clamp(0.5rem, 5vw, 1rem); */ /* YAY makes text scale with ui */
+  color: var(--accent2);
+  
+  font-size: 2.5rem;
+  /*font-size: clamp(1.5rem, 5vw, 1.9rem); /* YAY makes text scale with ui */*/
 }
 h2 {
   font-family: var(--font-main);
@@ -473,4 +476,20 @@ h2 {
   aspect-ratio: 1/1;
   margin-right: 0.3rem;
   margin-left: 0.1rem;
+}
+
+
+
+/* 12.25.2026 01:18am idk man about page - site v2.1? */
+.info-card {
+    border: #363C63;
+    border-radius: 50px;
+    border-width: 3px;
+
+    position: relative;
+    display: flex;
+}
+.info-column {
+    position: relative;
+    display: flex; 
 }
